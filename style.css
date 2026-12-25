@@ -1,27 +1,28 @@
-body {
-  margin: 0;
+.card {
+  box-sizing: border-box;
+  width: 100%;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 10px 12px;
+  background: #4f514d;
+  color: #fff;
+  border-radius: 8px;
   font-family: Arial, sans-serif;
 }
-.card {
-  display: inline-flex;
-  align-items: center;
-  gap: 10px;
-  background: #fff;
-  padding: 8px 12px;
-  border-radius: 8px;
-}
-.number {
+.card .number {
   font-size: 1rem;
   font-weight: bold;
-  color: #e94560;
   white-space: nowrap;
 }
-button {
-  padding: 4px 10px;
-  background: #1a1a2e;
-  color: #fff;
+.card button {
+  padding: 5px 10px;
+  background: #fff;
+  color: #4f514d;
   border: none;
   border-radius: 6px;
   cursor: pointer;
-  font-size: 0.8rem;
+  font: bold 0.8rem Arial, sans-serif;
 }
